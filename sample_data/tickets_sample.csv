@@ -1,0 +1,5 @@
+ticket_id,subject,description,status,priority,created_at,updated_at,assignee,group,tags,requester
+1001,Login error,User cannot sign in to VPN,open,high,2026-03-18 08:15:00,2026-03-18 09:00:00,Alice,Helpdesk,"login;vpn",user1@example.com
+1002,Payment issue,Customer says invoice was charged twice,pending,urgent,2026-03-18 10:00:00,2026-03-18 11:20:00,Bob,Billing,"billing;refund",user2@example.com
+1003,Laptop won't connect,New laptop drops Wi-Fi every 10 minutes,open,medium,2026-03-19 13:05:00,2026-03-19 14:40:00,Chris,IT Ops,"wifi;hardware",user3@example.com
+1004,How to reset MFA,Need instructions for MFA reset,solved,low,2026-03-19 15:10:00,2026-03-19 16:00:00,Alice,Helpdesk,"mfa;howto",user4@example.com
